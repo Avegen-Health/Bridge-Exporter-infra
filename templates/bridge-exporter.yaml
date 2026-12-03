@@ -9,7 +9,6 @@ Parameters:
   AwsSnsNotificationEndpoint:
     Type: String
     Description: Email address for AWS SNS notifications
-    Default: akash.shinde@avegenhealth.com
   BridgeEnv:
     Type: String
     Default: dev
@@ -18,7 +17,6 @@ Parameters:
     Default: heroku
   BridgeWorkerEmail:
     Type: String
-    Default: akash.shinde@avegenhealth.com
   BridgeWorkerPassword:
     Type: String
     NoEcho: true
