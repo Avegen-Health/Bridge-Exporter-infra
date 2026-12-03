@@ -3,10 +3,10 @@ stack_name: bridge-exporter-uat
 parameters:
   AttachmentsBucket: org-gvbridge-attachment-devstaging
   AwsDefaultVpcId: vpc-06153fdc5047df63c
-  AwsSnsNotificationEndpoint: akash.shinde@avegenhealth.com
+  AwsSnsNotificationEndpoint: !ssm /bridge-exporter-uat/AwsSnsNotificationEndpoint
   BridgeEnv: uat
   BridgeUser: heroku
-  BridgeWorkerEmail: akash.shinde@avegenhealth.com
+  BridgeWorkerEmail: !ssm /bridge-exporter-uat/BridgeWorkerEmail
   BridgeWorkerStudy: api
   BridgeWorkerPassword: !ssm /bridge-exporter-uat/BridgeWorkerPassword
   EC2InstanceType: t3a.medium
